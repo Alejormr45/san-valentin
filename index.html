@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Valentín</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+
+<div class="pantalla-inicial" id="inicioPantalla">
+    <button class="btn-inicio" onclick="mostrarContenido()">
+        Presióname 💙
+    </button>
+</div>
+
+
+
+<div id="contenido">
+
+    
+    <header class="navbar">
+        <div class="logo">San Valentín</div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#mensaje">Mensaje</a>
+            <a href="#galeria">Galería</a>
+        </nav>
+    </header>
+
+    
+    <section class="banner" id="inicio">
+        <div class="texto-banner">
+            <h1>FELIZ SAN VALENTÍN 💙</h1>
+            <p>No sabes cuán especial eres para mí</p>
+        </div>
+    </section>
+
+    
+    <section class="seccion" id="mensaje">
+        <h2>¿Por qué te amo?</h2>
+
+        <p>
+            Desde que te conocí, mi mundo empezó a dar vueltas.
+            Tengo tantas cosas por decirte y tantas cosas que quiero vivir contigo.
+        </p>
+
+        <p>
+            Recuerdo el primer día que nos trasnochamos hablando...
+            Sentí una calidez que nunca antes había sentido.
+        </p>
+
+        <p>
+            Cuando terminamos, apagué mi computador y me quedé mirando al techo,
+            pensando que eras alguien verdaderamente especial.
+        </p>
+
+        <p>
+            Has hecho cambios impresionantes en mi vida, y todos han sido para bien.
+        </p>
+
+        <p>
+            Aunque a veces te enojes o estemos lejos,
+            este corazoncito siempre guardará tu lugar.    
+        </p>
+
+        <p>
+            Porque ese lugar es siendo mi esposa.
+            Te amo, mi cielo. 💙
+        </p>
+    </section>
+
+    
+    <section class="seccion" id="galeria">
+        <h2>Galería de recuerdos</h2>
+
+        <div class="grid-fotos">
+
+            <div class="card">
+                <img src="Imagenes/A.jpeg" alt="">
+                <div class="overlay">
+                    <p>Un mundo a tu lado es lo que quiero por el resto de nuestras vidas 💙</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="Imagenes/B.jpeg" alt="">
+                <div class="overlay">
+                    <p>Eres el sol que me ilumina dia a dia ✨</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="Imagenes/C.jpeg" alt="">
+                <div class="overlay">
+                    <p>Nunca olvidare el momento en que conoci a mi hermosa esposa</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="Imagenes/D.jpeg" alt="">
+                <div class="overlay">
+                    <p>Tu sonrisa ilumina mis días</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="Imagenes/E.jpeg" alt="">
+                <div class="overlay">
+                    <p>Cada instante contigo es mágico 💫</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="Imagenes/F.jpeg" alt="">
+                <div class="overlay">
+                    <p>Siempre tú, siempre nosotros 💙</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+
+
+
+<div id="youtube-player" style="width:0;height:0;"></div>
+
+<script>
+    let player;
+
+    function onYouTubeIframeAPIReady() {
+        player = new YT.Player('youtube-player', {
+            height: '0',
+            width: '0',
+            videoId: '46AmgEfifwk',
+            playerVars: {
+                autoplay: 1,
+                loop: 1,
+                playlist: '46AmgEfifwk'
+            },
+            events: {
+                onReady: function(event) {
+                    event.target.setVolume(30); 
+                }
+            }
+        });
+    }
+
+   
+    var tag = document.createElement('script');
+    tag.src = "https://www.youtube.com/iframe_api";
+    document.body.appendChild(tag);
+</script>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
